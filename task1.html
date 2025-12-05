@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>document</title>
+  <link rel="stylesheet" href="styles.css">
+<style>
+    *{
+        margin: 0;
+    }
+    .page1{
+        height: 100vh;
+        background-color: rgb(188, 216, 232);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    header
+    {
+    background-color: rgb(10, 185, 150);
+    text-align: center;
+    height: 5%;
+    width: 95%;
+    font-size: 30px;
+    }
+    main{
+        height: 75%;
+        width: 95%;
+        display: flex;
+        justify-content: space-between;
+    
+    }
+    aside
+    {
+        background-color: green;
+        width: 35%;
+        height:100%;
+        text-align:center;
+        display: flex;
+        justify-content:center;
+        align-items: center;
+        gap: 30px;
+        font-size: 30px;
+    }
+    article
+    {
+        background-color:orange;
+        width: 62%;
+        height:100%;
+        display:flex ;
+        flex-direction: column;
+        justify-content:center ;
+        align-items: center;
+        gap: 30px;
+        font-size: 30px;
+    }
+    
+.image{
+   
+        display: flex;
+        gap: 30px;
+         align-items: center;
+          justify-content:baseline;
+}
+.img{
+ background-color:rgb(234, 196, 80);
+        width: 150px;
+        height:150px;
+        display: flex;
+        justify-content:center ;
+        align-items: center;
+        font-size: 30px;
+}
+    footer{
+    background-color: rgb(10, 185, 150);
+    text-align: center;
+    height: 5%;
+    width: 95%;
+    font-size: 30px;
+    }
+</style>
+</head>
+<body>
+<div class="page1">
+    <header>Header</header>
+    <main>
+        <aside>Aside</aside>
+        <article>
+            Article
+            <div class="image">
+                <div class="img">image</div>
+                <div class="img">image</div>
+                <div class="img">image</div>
+            </div> 
+        </article>
+    </main>
+         <footer>Footer</footer>
+</div>
+</body>
+</html>
